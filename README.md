@@ -2,6 +2,15 @@
 
 [中文](#中文) | [English](#english)
 
+
+## 下载 / Download
+
+- [下载中文版 3.73（含中文说明书）](https://github.com/liudapao880807-arch/dapex-gcp/releases/download/v3.73/DAPEX_GCP_3.73_CN.zip)
+- [Download English 3.73 (with English guide)](https://github.com/liudapao880807-arch/dapex-gcp/releases/download/v3.73/DAPEX_GCP_3.73_EN.zip)
+- [版本说明 / Release notes](https://github.com/liudapao880807-arch/dapex-gcp/releases/tag/v3.73)
+
+首次安装和所有系统配置尚未全面验证。安装及使用需要有效激活码。 / First-time installation and every system configuration have not been fully tested. A valid activation code is required.
+
 ## 中文
 
 DAPEX GCP 是 Windows 版 MetaTrader 5 的黄金行情观察工具。它在 XAUUSD 的 M5 图表上帮助用户观察不同时间窗口的价格净变化、波动范围与市场信息。
